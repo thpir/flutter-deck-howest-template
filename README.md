@@ -1,16 +1,24 @@
-# flutter_deck_howest_template
+# Flutter Deck Howest Template
 
-A new Flutter project.
+This template can be used for:
+1. Students and Teachers at Howest that want to create a presentation with Flutter Deck
+2. All Flutter devs, that want to learn how to create templates for Flutter deck
 
-## Getting Started
+## Getting started
+### Styling and templates
 
-This project is a starting point for a Flutter application.
+The Howest colors and fonts can be found in the `howest_style.dart` file. The preconfigured template slides are found in the `templates` folder. Currently there are 3 types of slides preconfigured:
 
-A few resources to get you started if this is your first Flutter project:
+* A title slide
+* A subtitle slide
+* A content slide
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+An unordered list item widget can also be found under templates in case you want to make an unordered list in your slide content. 
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+### Adding slides
+
+The slides folder will hold your slide content. This is the widget that you will create, customize and pass to one of the templates of your choosing. 
+
+In the `main.dart file`, you can find the FlutterDeckApp widget which has a property named `slides`. This propery expects a `List<Widget>`. Add as many template slides as you want to this list with your own content. 
+
+Some slides have been added as an example. 
